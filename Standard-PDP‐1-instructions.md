@@ -11,7 +11,7 @@ This applies to all models of the PDP-1.  They are:
 | `dip Y`     | Deposit instruction part of _A(C)_ in _Y_     | 30         |
 | `div Y`     | Divide                                        | 56         |
 | `dzm Y`     | Zero 'C(Y)'                                   | 34         |
-| `idx Y`     | Index _C(Y) and leave in _Y_ and _AC_         | 44         |
+| `idx Y`     | Index _C(Y)_ and leave in _Y_ and _AC_        | 44         |
 
 
 Taken from [PDP-1 Instruction List (1963)](https://bitsavers.org/pdf/dec/pdp1/F16A_PDP-1_Instruction_List_196307.pdf)
