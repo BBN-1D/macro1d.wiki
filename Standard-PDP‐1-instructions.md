@@ -10,7 +10,7 @@ This applies to all models of the PDP-1.  They are:
 | `dio Y`     | Deposit _C(I/O)_ into _Y_                     | 32         |
 | `dip Y`     | Deposit instruction part of _A(C)_ in _Y_     | 30         |
 | `div Y`     | Divide                                        | 56         |
-| `dzm Y`     | Zero 'C(Y)'                                   | 34         |
+| `dzm Y`     | Zero _C(Y)_                                   | 34         |
 | `idx Y`     | Index _C(Y)_ and leave in _Y_ and _AC_        | 44         |
 
 
